@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movimiento Pedagógico Colombiano - UPTC</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/Icon.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>El Camino del Movimiento Pedagógico</h1>
+    </header>
+
+    <div id="fab-container" class="fab-wrapper">
+        <button id="btn-flotante" class="fab-image" title="Cambiar Vista">
+            <img src="img/2.png" class="img-main" alt="Icono Reposo">
+            <img src="img/1.png" class="img-hover" alt="Icono Hover">
+        </button>
+    </div>
+
+    <main id="main-content">
+        <section id="timeline-section">
+            <div class="timeline-container" id="timeline"></div>
+        </section>
+
+        <section id="galeria-section" class="galeria-container" style="display:none;">
+            <h2 class="section-title">Galería de Pensadores e Influencias</h2>
+            <div class="pensadores-grid" id="pensadores"></div>
+        </section>
+    </main>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modal-img-holder"></div>
+            <div class="modal-body">
+                <h2 id="modal-title"></h2>
+                <hr>
+                <p id="modal-desc"></p>
+                <div id="modal-meta"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
